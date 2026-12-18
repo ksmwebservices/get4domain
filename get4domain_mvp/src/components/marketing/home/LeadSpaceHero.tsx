@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Check, Home, Info, MessageCircle, Wallet, Wrench } from 'lucide-react';
+import { ArrowRight, Home, Info, MessageCircle, Wrench } from 'lucide-react';
 
 const STEPS: { title: string; blurb: string }[] = [
   { title: 'Make your free page', blurb: 'Tell us your trade and city. Your page is ready in minutes, with your services, pictures and prices.' },
@@ -13,7 +13,7 @@ const SERVICES = [
   { name: 'Pipe leak fix', price: 'Rs 600' },
 ];
 
-/** The first thing a visitor sees on the home page: LeadSpace, our own product, ahead of DomainApp. No per-customer price is typed here; it is set per trade and city in the admin. */
+/** The first thing a visitor sees on the home page. Positions the site as a WebApp with AI Studio. No price is typed in the hero (owner decision). */
 export default function LeadSpaceHero() {
   return (
     <section id="leadspace" className="relative overflow-hidden bg-slate-950">
@@ -30,25 +30,22 @@ export default function LeadSpaceHero() {
             Your Online Business Visibility Partner
           </span>
           <h1 className="mt-4 text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Get found online. <span className="text-gradient-hero">Pay only for real customers.</span>
+            Turn Your Website Into <span className="text-gradient-hero">a WebApp</span>
           </h1>
-          <p className="mx-auto mt-5 max-w-xl text-lg text-slate-400 lg:mx-0">
-            LeadSpace gives your business a free page that works like a small app. Customers ask for you on it and confirm on WhatsApp. You pay a small amount only for each verified customer.
+          <p className="mx-auto mt-4 max-w-xl text-xl font-semibold text-slate-200 lg:mx-0">
+            Manage your full business operations, along with AI Studio.
           </p>
-          <ul className="mx-auto mt-5 flex max-w-xl flex-col gap-2 text-left text-sm text-slate-300 lg:mx-0">
-            {['No website to build, no ads to manage', 'Your phone number and address stay private', 'Prepaid wallet: you control every rupee'].map((t) => (
-              <li key={t} className="flex items-center gap-2"><Check className="h-4 w-4 flex-shrink-0 text-warning-300" aria-hidden />{t}</li>
-            ))}
-          </ul>
+          <p className="mx-auto mt-4 max-w-xl text-lg text-slate-400 lg:mx-0">
+            A professional industry website and the full web-app behind it: leads, CRM, bookings, invoices, WhatsApp and AI content, from your laptop or phone.
+          </p>
           <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
             <Link href="/register?product=leadspace" className="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-warning-400 px-6 py-3 font-semibold text-slate-900 transition-all hover:bg-warning-300 hover:shadow-glow-amber sm:w-auto">
               Create your free page <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
-            <Link href="/leadspace" className="inline-flex w-full items-center justify-center rounded-xl border border-slate-600 px-6 py-3 font-medium text-white hover:bg-slate-800 sm:w-auto">
-              How LeadSpace works
+            <Link href="/how-it-works" className="inline-flex w-full items-center justify-center rounded-xl border border-slate-600 px-6 py-3 font-medium text-white hover:bg-slate-800 sm:w-auto">
+              See how it works
             </Link>
           </div>
-          <p className="mt-4 text-xs text-slate-500">For drivers, freelancers, clinics, tutors, salons, start-ups and small shops. Running a bigger business? <a href="#domainapp" className="text-primary-300 underline">See DomainApp</a>.</p>
         </div>
 
         {/* a small LeadSpace page, drawn in markup (sample business, no real data) */}
@@ -77,7 +74,6 @@ export default function LeadSpaceHero() {
               </div>
             </div>
           </div>
-          <div className="mt-3 flex items-center justify-center gap-2 text-xs text-slate-400"><Wallet className="h-3.5 w-3.5 text-warning-300" aria-hidden />Verified on WhatsApp · billed from your wallet</div>
         </div>
       </div>
 
