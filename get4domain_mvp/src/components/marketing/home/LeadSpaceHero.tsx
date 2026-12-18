@@ -2,9 +2,9 @@ import Link from 'next/link';
 import { ArrowRight, Home, Info, MessageCircle, Wrench } from 'lucide-react';
 
 const STEPS: { title: string; blurb: string }[] = [
-  { title: 'Make your free page', blurb: 'Tell us your trade and city. Your page is ready in minutes, with your services, pictures and prices.' },
-  { title: 'Customers verify on WhatsApp', blurb: 'Every enquiry, booking or order is confirmed with a WhatsApp code before it reaches you.' },
-  { title: 'Pay only per verified customer', blurb: 'No monthly fee. Top up a wallet and each verified customer is charged once, at a price you see first.' },
+  { title: 'Pick your industry', blurb: 'Choose your trade and city. Your professional website is ready in minutes, with services, pictures and prices.' },
+  { title: 'Customers reach you on WhatsApp', blurb: 'Every enquiry and booking comes to you through the Get4Domain WhatsApp number, and lands in your leads list.' },
+  { title: 'Grow with our team', blurb: 'Your site is free to start. Our team runs campaigns to bring you more customers, on a monthly plan you choose.' },
 ];
 
 const SERVICES = [

@@ -86,3 +86,11 @@ All paths are under C:\Get4Domain\get4domain-mseo\get4domain_mvp\src\.
 
 ### Not found
 - how-it-works page (components/HowItWorks.tsx): no matches.
+
+## Update: step cards (follow-up change)
+Only the STEPS array in get4domain_mvp/src/components/marketing/home/LeadSpaceHero.tsx changed (3 lines). Layout and styling untouched.
+- Card 1: "Pick your industry" / "Choose your trade and city. Your professional website is ready in minutes, with services, pictures and prices."
+- Card 2: "Customers reach you on WhatsApp" / "Every enquiry and booking comes to you through the Get4Domain WhatsApp number, and lands in your leads list."
+- Card 3: "Grow with our team" / "Your site is free to start. Our team runs campaigns to bring you more customers, on a monthly plan you choose."
+No prices, wallet, per-verified-customer, no-monthly-fee wording or phone number. The old step-card line in the "Other old wording" list above (LeadSpaceHero.tsx:7) is now fixed.
+Build: npm run build succeeded (823 pages). Lint still not configured. Check in browser: three cards under the hero show the new text.
