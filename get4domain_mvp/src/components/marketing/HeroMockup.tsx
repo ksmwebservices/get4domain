@@ -2,7 +2,7 @@
 
 import { useEffect, useState, type ComponentType } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Play, Check, ShoppingBag, LayoutDashboard, Phone, Sparkles, Megaphone, Wallet, Globe, UserRound, CalendarCheck, Receipt, AlertTriangle, Bell, Building2, Users, Star, Clock, MessageCircle, type LucideProps } from 'lucide-react';
+import { ArrowRight, Play, ShoppingBag, LayoutDashboard, Phone, Sparkles, Megaphone, Wallet, Globe, UserRound, CalendarCheck, Receipt, AlertTriangle, Bell, Building2, Users, Star, Clock, MessageCircle, type LucideProps } from 'lucide-react';
 import { SHOWCASE, type Tone, type VendorDash, type ClientDash, type DashRow, type ShowcaseCategory } from '@/data/hero-showcase';
 import InstallPwaButton from './InstallPwaButton';
 
@@ -105,29 +105,17 @@ export default function HomeHero() {
             </div>
 
             {/* headline — OUR copy (locked); reference sizing/leading */}
-            <h2 className="mt-3 animate-fade-up text-[1.75rem] font-extrabold leading-[1.1] tracking-tight text-white sm:text-4xl lg:text-5xl" style={{ animationDelay: '60ms' }}>
+            <h1 className="mt-3 animate-fade-up text-[1.75rem] font-extrabold leading-[1.1] tracking-tight text-white sm:text-4xl lg:text-5xl" style={{ animationDelay: '60ms' }}>
               Turn Your Website Into a <span className="text-gradient-hero">WebApp</span>
               <span className="mt-1.5 block text-lg font-semibold text-slate-200 sm:text-xl lg:text-2xl">
                 Manage your full business operations, along with <span className="text-warning-300">AI Studio</span>.
               </span>
-            </h2>
+            </h1>
 
             {/* subheadline */}
             <p className="mx-auto mt-3 max-w-md animate-fade-up text-sm leading-relaxed text-slate-400 sm:mx-0" style={{ animationDelay: '120ms' }}>
               A professional industry website <span className="font-medium text-slate-200">and</span> the full web-app behind it — leads, CRM, bookings, invoices, WhatsApp &amp; AI content, from your laptop or phone.
             </p>
-
-            {/* pricing chip (reference style; amber → our gold) */}
-            <div className="mt-3 flex animate-fade-up justify-center sm:justify-start" style={{ animationDelay: '180ms' }}>
-              <div className="flex max-w-full items-center gap-2 rounded-xl border border-warning-400/30 bg-warning-400/10 px-3 py-2 text-sm">
-                <span className="font-bold text-warning-200">₹999/mo</span>
-                <span className="text-xs text-slate-400">or</span>
-                <span className="font-bold text-warning-200">₹1,999/mo</span>
-                <span className="ml-1 inline-flex items-center gap-0.5 rounded-full bg-success-500/15 px-1.5 py-0.5 text-[9px] font-medium text-success-300">
-                  <Check className="h-2 w-2" /> Billed annually
-                </span>
-              </div>
-            </div>
           </div>
 
           {/* MOCKUP — view switcher + device stage + subdomain label */}

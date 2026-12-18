@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { ArrowRight, Play, Sparkles } from 'lucide-react';
 import Faq from '@/components/marketing/Faq';
 import HeroMockup from '@/components/marketing/HeroMockup';
-import LeadSpaceHero from '@/components/marketing/home/LeadSpaceHero';
 import PlatformSection from '@/components/marketing/home/PlatformSection';
 import FeatureGrid from '@/components/marketing/home/FeatureGrid';
 import DashboardPreview from '@/components/marketing/home/DashboardPreview';
@@ -56,10 +55,7 @@ const FAQS = [
 export default function HomePage() {
   return (
     <>
-      {/* SECTION 1 — LEADSPACE: our own product leads the page */}
-      <LeadSpaceHero />
-
-      {/* SECTION 2 — DOMAINAPP: for bigger businesses (the Bolt hero grid; renders its own dark section) */}
+      {/* SECTION 1 — HERO: the animated DomainApp hero is the first section under the nav (renders its own dark section) */}
       <div id="domainapp">
         <HeroMockup />
       </div>

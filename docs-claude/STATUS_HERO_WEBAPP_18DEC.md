@@ -94,3 +94,19 @@ Only the STEPS array in get4domain_mvp/src/components/marketing/home/LeadSpaceHe
 - Card 3: "Grow with our team" / "Your site is free to start. Our team runs campaigns to bring you more customers, on a monthly plan you choose."
 No prices, wallet, per-verified-customer, no-monthly-fee wording or phone number. The old step-card line in the "Other old wording" list above (LeadSpaceHero.tsx:7) is now fixed.
 Build: npm run build succeeded (823 pages). Lint still not configured. Check in browser: three cards under the hero show the new text.
+
+## Update: one hero only (owner correction)
+Files changed: get4domain_mvp/src/app/(marketing)/page.tsx, get4domain_mvp/src/components/marketing/HeroMockup.tsx.
+- page.tsx: LeadSpaceHero (headline, Ravi Plumbing phone, step cards) no longer used on the home page; import removed. LeadSpaceHero.tsx is NOT deleted. The animated HeroMockup is now the first section under the nav (still inside <div id="domainapp">).
+- HeroMockup.tsx: removed only the price pill ("₹999/mo or ₹1,999/mo" + "Billed annually") and the now-unused `Check` import. The headline tag changed h2 -> h1 (same classes, same look): removing LeadSpaceHero removed the page's only h1, and SEO needs one. HeroMockup is used only on the home page.
+- Spacing: the Header is `sticky top-0` (in flow, not fixed), so the hero starts right below it; existing hero top padding (pt-6 / sm:pt-10 / lg:pt-14) kept. Nothing is hidden under the nav.
+- Built home HTML (.next/server/app/index.html): "Turn Your Website Into" appears once, one <h1>, no "Ravi Plumbing".
+- Build: npm run build OK (823 pages), tsc clean. Lint not configured.
+- Browser check: hero is first, no price pill, tabs/animation/chips/buttons as before, no double headline, spacing under the nav looks right on mobile and desktop.
+
+### Prices still on the home page (NOT changed, per "keep everything else")
+- HeroMockup.tsx: "Buy Now — ₹999/mo" button label (in the hero itself, check this against the no-price decision).
+- HeroMockup.tsx: "BOS ₹1,999/mo" inside the phone mockup; "From ₹999/mo" mini-card.
+- Home meta/OG description ends "From ₹999/mo." (set outside site.ts BRAND_DESCRIPTION; find where) and JSON-LD Offers with prices.
+- HomePricing section, home FAQ "How much does it cost?".
+- The old home FAQ "What is LeadSpace?" is still there (page.tsx).
